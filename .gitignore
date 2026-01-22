@@ -1,5 +1,6 @@
 # Python virtual environment
 .venv/
+vh/
 
 # Python cache
 __pycache__/
@@ -8,7 +9,16 @@ __pycache__/
 # Environment variables
 .env
 
-# Node / frontend (if any)
+# Node / frontend
 node_modules/
 dist/
 build/
+.next/
+
+# Databases
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
